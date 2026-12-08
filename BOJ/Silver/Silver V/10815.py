@@ -1,3 +1,5 @@
+# set 연습
+
 import sys
 
 input = sys.stdin.readline

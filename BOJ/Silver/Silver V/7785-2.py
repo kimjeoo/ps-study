@@ -1,4 +1,4 @@
-# value가 필요한 게 아니니까 set 사용
+# set 연습
 
 import sys
 
